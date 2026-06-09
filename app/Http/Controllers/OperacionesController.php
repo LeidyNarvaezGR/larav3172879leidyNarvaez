@@ -73,12 +73,12 @@ public function amigos($num1, $num2)
     $suma1 = 0;
     $suma2 = 0;
 
-    // Suma de divisores propios de num1
+
     for ($i = 1; $i < $num1; $i++) {
         $suma1 += ($num1 % $i == 0) ? $i : 0;
     }
 
-    // Suma de divisores propios de num2
+    
     for ($j = 1; $j < $num2; $j++) {
         $suma2 += ($num2 % $j == 0) ? $j : 0;
     }
@@ -87,5 +87,6 @@ public function amigos($num1, $num2)
         ? "Los números $num1 y $num2 son amigos."
         : "Los números $num1 y $num2 no son amigos.";
 }
+
 
 }
